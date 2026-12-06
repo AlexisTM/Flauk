@@ -1,0 +1,12 @@
+[submodule "repos/murmur"]
+	path = repos/murmur
+	url = git@github.com:AlexisTM/murmur.git
+[submodule "repos/doctale"]
+	path = repos/doctale
+	url = git@github.com:aukmind/doctale.git
+[submodule "repos/tincan"]
+	path = repos/tincan
+	url = git@github.com:AlexisTM/tincan.git
+[submodule "repos/musiccella"]
+	path = repos/musiccella
+	url = git@github.com:AlexisTM/musiccella.git

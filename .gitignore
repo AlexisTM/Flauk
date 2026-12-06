@@ -1,0 +1,9 @@
+/build/
+# Upload keys and their passwords: never in git.
+/signing/
+*.keystore
+*.jks
+android/build-logic/build/
+android/build-logic/.gradle/
+android/build-logic/.kotlin/
+__pycache__/
